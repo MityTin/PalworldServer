@@ -1,0 +1,9 @@
+
+
+[2025-12-24 20:58:16] Client version: 1766451518
+[2025-12-24 20:58:16] Loading workshop items for 0 installed apps for user [a:1:119524474]:
+
+
+[2025-12-24 20:59:21] Client version: 1766451518
+[2025-12-24 20:59:21] Loading workshop items for 0 installed apps for user [a:1:1053230394]:
+[2025-12-24 20:59:23] [AppID 2394010] Loaded workshop items in "C:\serverpalworld\steamapps\workshop" (0 installed, 0 needed)

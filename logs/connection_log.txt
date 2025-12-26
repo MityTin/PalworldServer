@@ -1,0 +1,8 @@
+
+
+[2025-12-24 20:57:00] Client version: 1766451518
+[2025-12-24 20:57:00] Log session started
+[2025-12-24 20:57:00] [Logged Off, 0, 0] [U:1:0] CCMInterface::SetSteamID( [U:1:0] )
+[2025-12-24 20:57:01] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / [2404:3fc0:0:106::670a:7c55]:80 ([2404:3fc0:0:106::670a:7c55]:80)) - SUCCESS
+[2025-12-24 20:57:01] IPv6 HTTP connectivity test (ipv6check-http.steamserver.net / [2404:3fc0:0:106::670a:7c55]:80 ([2404:3fc0:0:106::670a:7c55]:80)) - server indicated we are using ipv6, external address = '2402:800:634d:b3e0:187d:b43d:bcc0:2e5c'
+[2025-12-24 20:57:01] IPv6 UDP connectivity test (ipv6check-udp.steamserver.net / [2404:3fc0:0:106::670a:7c5a]:27019) - SUCCESS

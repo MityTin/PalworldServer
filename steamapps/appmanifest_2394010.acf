@@ -1,0 +1,48 @@
+"AppState"
+{
+	"appid"		"2394010"
+	"Universe"		"1"
+	"LauncherPath"		"C:\\serverpalworld\\steamcmd.exe"
+	"name"		"Palworld Dedicated Server"
+	"StateFlags"		"4"
+	"installdir"		"PalServer"
+	"LastUpdated"		"1766584944"
+	"LastPlayed"		"0"
+	"SizeOnDisk"		"4221497388"
+	"StagingSize"		"0"
+	"buildid"		"21102946"
+	"LastOwner"		"0"
+	"DownloadType"		"1"
+	"UpdateResult"		"0"
+	"BytesToDownload"		"3359814768"
+	"BytesDownloaded"		"3359814768"
+	"BytesToStage"		"4221497388"
+	"BytesStaged"		"4221497388"
+	"TargetBuildID"		"21102946"
+	"AutoUpdateBehavior"		"0"
+	"AllowOtherDownloadsWhileRunning"		"0"
+	"ScheduledAutoUpdate"		"0"
+	"InstalledDepots"
+	{
+		"1004"
+		{
+			"manifest"		"5612541580377302256"
+			"size"		"64647928"
+		}
+		"2394011"
+		{
+			"manifest"		"692560762945891918"
+			"size"		"4156849460"
+		}
+	}
+	"SharedDepots"
+	{
+		"228989"		"228980"
+	}
+	"UserConfig"
+	{
+	}
+	"MountedConfig"
+	{
+	}
+}

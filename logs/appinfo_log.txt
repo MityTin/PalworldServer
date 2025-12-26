@@ -1,0 +1,6 @@
+
+
+[2025-12-24 20:57:00] Client version: 1766451518
+[2025-12-24 20:57:00] ThreadedReadFromDisk: loading appinfo cache from: C:\serverpalworld/appcache/appinfo.vdf
+[2025-12-24 20:57:00] ThreadedReadFromDisk: failed to open file: C:\serverpalworld/appcache/appinfo.vdf
+[2025-12-24 20:57:00] CAppInfoCacheReadFromDiskThread took 0 milliseconds to initialize
